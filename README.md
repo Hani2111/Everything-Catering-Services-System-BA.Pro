@@ -23,9 +23,9 @@ Event decomposition and CRUD analysis · UML domain modelling (associations, mul
 
 Based on a supplied case brief; not validated with stakeholders. Assumptions were not documented in the original submission. Each document ends with an **Improvements** section noting known weaknesses (for example, reversed generalisation arrows in the class diagram and missing guard conditions in the state machine).
 
-## Use of AI tools
+## Use of tools
 
-*(Add your declaration here if you used AI tools, to match your institution's requirements.)*
+Microsoft Visio
 
 ## Author
 
